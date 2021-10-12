@@ -1,1 +1,1 @@
-**Welcome to the beattosetto wiki!**
+**Welcome to the beattosetto project wiki!**
