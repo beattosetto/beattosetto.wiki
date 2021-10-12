@@ -5,3 +5,6 @@
 
 ## Requirement
 [[Requirement]]
+
+## Vision Statement
+[[Vision Statement]]
