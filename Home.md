@@ -1,5 +1,5 @@
 **Welcome to the beattosetto project wiki!**
-## beattosetto project documentation.
+## beattosetto documentation.
 1. [[Requirement]]  
 2. [[Vision Statement]]
 ## Iteration plan
