@@ -1,7 +1,8 @@
 **Welcome to the beattosetto project wiki!**
 ## beattosetto documentation.
-1. [[Requirement]]  
-2. [[Vision Statement]]
+- [[Requirement]]  
+- [[Vision Statement]]
+- [[UML diagram]]
 ## Iteration plan
 - [[Iteration 1 plan]] and [Iteration 1 Taskboards](https://github.com/beattosetto/beattosetto/projects/1) 
 - [[Iteration 2 plan]]
