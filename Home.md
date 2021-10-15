@@ -1,5 +1,5 @@
 **Welcome to the beattosetto project wiki!**
-## beattosetto documentation.
+## beattosetto documentation
 - [[Requirement]]  
 - [[Vision Statement]]
 - [[UML diagram]]
