@@ -9,6 +9,5 @@
 - Users can embed a beatmap on other websites.
 - The collection owner can approve or reject suggestions.
 - User can access the website.
-- User can log-in & log-out.
 
 [[Home]]
