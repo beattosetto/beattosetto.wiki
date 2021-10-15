@@ -1,7 +1,7 @@
 **Welcome to the beattosetto project wiki!**
 ## beattosetto project documentation.
-[[Requirements]]
-[]
+[[Requirement]]  
+[[]]
 ## Iteration plan
 [[Iteration 1 plan]]
 
