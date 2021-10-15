@@ -3,5 +3,5 @@
 1. [[Requirement]]  
 2. [[Vision Statement]]
 ## Iteration plan
-[[Iteration 1 plan]]
+- [[Iteration 1 plan]]
 
