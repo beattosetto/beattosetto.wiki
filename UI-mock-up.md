@@ -14,3 +14,5 @@
 ![Empty Collection Creation Page-1](https://user-images.githubusercontent.com/71697625/137614966-d6516b21-b18a-4b23-aa10-b2c0d35fee97.png)
 
 - [UI mock up file](https://www.figma.com/file/TPHQOL0zP427o4ly217ZYd/Beattosetto?node-id=2488%3A799)
+
+[[Home]]
