@@ -13,4 +13,16 @@
 - The project is ready for development and deployment
 - Wiki & README.md are easy to read
 
+## Retrospective
+What have we done?
+- Finish iteration1 wiki 
+- Finish UI mock up
+- Finish create UML diagram
+- Set up the environment for this project
+
+What needs improvement?
+- Work almost too late 
+- Starting project too late 
+
+
 [[Home]]
