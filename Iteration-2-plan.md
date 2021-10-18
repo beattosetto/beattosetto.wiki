@@ -19,4 +19,11 @@
 - Database model is ready for further development
 - Users can create the collection to website
 
+## Retrospective
+What have we done?
+
+
+What needs improvement?
+
+
 [[Home]]
