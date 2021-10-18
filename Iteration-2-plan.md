@@ -3,17 +3,20 @@
 - Create login page
 - Implement the login system
 - Create database model from the UML diagram
-- Create view for the homepage and create collection page
+- Create view for the homepage
+- Create collection page
 
 ## Features
 - Login page
+- Register page
 - Home page
-- Collection page
 - Database model
+- Create collections
 
 ## Acceptance Criteria
-- Users can login & logout with Django built-in accounts 
-- Basic HTML mockups are deployed (Not include data from database)
+- Users can login & logout with Django & osu! accounts 
+- Home page show the list of collections
 - Database model is ready for further development
+- Users can create the collection to website
 
 [[Home]]
