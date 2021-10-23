@@ -21,9 +21,13 @@
 
 ## Retrospective
 What have we done?
-
+- Create collection listing on the homepage
+- Create login system
+- Create collection creation page
 
 What needs improvement?
+- The process is blocking. Ex. Frontend needs to finish before backend.
+- Frontend is late because they are not familiar with Bootstrap. We may try to teach  Bootstrap first. 
 
 
 [[Home]]
