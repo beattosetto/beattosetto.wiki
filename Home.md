@@ -7,5 +7,5 @@
 ## Iteration
 - [[Iteration 1]] and [Iteration 1 Taskboards](https://github.com/beattosetto/beattosetto/projects/1) 
 - [[Iteration 2]] and [Iteration 2 Taskboards](https://github.com/beattosetto/beattosetto/projects/2)
-- [[Iteration 3]]
+- [[Iteration 3]] and [Iteration 3 Taskboards](https://github.com/beattosetto/beattosetto/projects/3)
 
