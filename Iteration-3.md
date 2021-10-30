@@ -30,9 +30,11 @@
 
 ## Retrospective
 What have we done?
-
+- We complete all features in this iteration.
 
 What needs improvement?
+- We need to write tests before writing some views.
+- We need to learn about mocking external API.
 
 
 [[Home]]
