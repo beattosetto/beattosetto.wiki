@@ -19,7 +19,7 @@
 - Collection Page
   - View, create and edit page
   - Beatmap addition
-- User Profile (Low priority)
+- User can add profile picture
 
 
 
