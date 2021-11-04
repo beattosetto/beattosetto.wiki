@@ -11,7 +11,7 @@
 - Add profile page
 - Add beatmap approval page
 - Add licensing on README.md
-- Regress from pull request in [[Iteration 4]]
+- Fix bug that is regress from pull request in [[Iteration 4]]
 
 ## Features
 - Collection Page
