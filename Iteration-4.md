@@ -29,6 +29,7 @@
 ## Retrospective
 
 **What have we done?**
+- We complete all features in this iteration.
 - Complete licensing issue.
 - Improve icons in information.
 - Add meta tags for SEO.
