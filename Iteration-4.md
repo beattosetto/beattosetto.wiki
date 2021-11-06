@@ -27,10 +27,26 @@
 - Have licensing in README.md.
 
 ## Retrospective
-What have we done?
 
+**What have we done?**
+- Complete licensing issue.
+- Improve icons in information.
+- Add meta tags for SEO.
+- Fix overflow bug.
+- Complete comment section.
+- Use multithread in Action (Beatmap information update system).
+- Fix color in action base on mockup.
+- Complete profile page (collection listing).
+- Complete beatmap approval system.
+- Complete beatmap (deletion only).
+- Complete live render beatmap card. User can view beatmap before adding.
+- Complete normal and osu! collection.
+- Transfer profile image from osu! account.
+- Fix fallback value bug. This changes make deleting user possible.
+- Fix logging bug occurred in PostgreSQL.
+- Add more tests
 
-What needs improvement?
-
+**What needs improvement?**
+- Test before adding features.
 
 [[Home]]
