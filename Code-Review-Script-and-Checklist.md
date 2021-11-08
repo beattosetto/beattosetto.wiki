@@ -37,4 +37,5 @@
 - All identified issues are fixed.
 - Defects and time log have been recorded
 
-[Original Document](https://docs.google.com/document/d/1gyQcNqt641v2PXebL3i-X7Pa4j9Eix5k0MaCh4dIYH0/edit?usp=sharing)
+[Original Document](https://docs.google.com/document/d/1gyQcNqt641v2PXebL3i-X7Pa4j9Eix5k0MaCh4dIYH0/edit?usp=sharing)  
+[[Home]]
