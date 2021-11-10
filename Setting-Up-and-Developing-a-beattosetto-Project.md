@@ -90,6 +90,6 @@ To get a key for **osu! API V1** follow this link and follow the instructions: h
 For information about **osu! API V1** check out the official documentation: https://github.com/ppy/osu-api/wiki <br/>
 
 In addition, **beattosetto** also uses **OAuth API** to connect **beattosetto** account with **osu!** account. To gain access you need to take following steps:
-1. Assuming that you've already created your osu! account, select your profile picture then settings. Or take the shortcut here: https://osu.ppy.sh/home/account/edit
+1. Assuming that you've already created your osu! account, select your profile picture then settings. If you're already logged in, take the shortcut here: https://osu.ppy.sh/home/account/edit
 2. Enter application name.
 3. Enter Callback URL, which is: `http://[Your domain name or loopback IP with port]/accounts/osu/login/callback/`
