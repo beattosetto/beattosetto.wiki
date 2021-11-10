@@ -94,7 +94,7 @@ In addition, **beattosetto** also uses **OAuth API** to connect **beattosetto** 
 2. Enter an application name.
 3. Enter a Callback URL which is: `http://[Your domain name or loopback IP with port]/accounts/osu/login/callback/`
 
-### Link summary:
+### Link summary
 | Link Information | Link |
 | --- | --- |
 | Request an **osu! API V1** key | https://osu.ppy.sh/p/api |
