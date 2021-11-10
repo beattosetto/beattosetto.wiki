@@ -95,7 +95,7 @@ In addition, **beattosetto** also uses **OAuth API** to connect **beattosetto** 
 3. Enter Callback URL, which is: `http://[Your domain name or loopback IP with port]/accounts/osu/login/callback/`
 
 ## rurusetto-allauth
-The `rurusetto-allauth` is a fork of `django-allauth` and was written by **HelloYeew**. The links to these modules' repositories can be found below:\
+The `rurusetto-allauth` is a fork of `django-allauth` and was written by **HelloYeew**. The links to these modules' repositories can be found below:
 | Module | Link |
 | --- | --- |
 | rurusetto-allauth | https://github.com/Rurusetto/rurusetto-django-allauth |
