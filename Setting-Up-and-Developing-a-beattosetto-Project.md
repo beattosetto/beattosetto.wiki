@@ -37,7 +37,7 @@ pip install virtualenv
 
 Then navigate to `...\beattosetto` and run the following command:
 ```
-virtualenv [virtual environment name of choice]
+virtualenv [virtual environment name]
 ```
 
 Now that you have your virtual environment set up, you can now activate the virtual environment by running either one of the following commands:
@@ -60,6 +60,18 @@ pip install -r requirements.txt
 And that's all for Python. Now for Django, we have a tiny setup to do and we're golden.
 
 ### Step 3: Running the Server
+Use this template environment file for your project:
+```
+SECRET_KEY = 
+DEBUG = True
+ALLOWED_HOSTS = 127.0.0.1
+
+OSU_OAUTH_CLIENT_ID = 
+OSU_OAUTH_CLIENT_SECRET = 
+OSU_API_V1_KEY = 
+``` 
+Place the `.env` in `...\beattosetto\beattosetto`
+
 Before running the server we have to migrate the database using the following command:
 ```
 python manage.py migrate
