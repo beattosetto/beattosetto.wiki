@@ -107,3 +107,14 @@ The `rurusetto-allauth` is a fork of `django-allauth` and was written by **Hello
 | --- | --- |
 | rurusetto-allauth | https://github.com/Rurusetto/rurusetto-django-allauth |
 | django-allauth | https://github.com/pennersr/django-allauth |
+
+## Dummy User
+We've provided you a dummy user with the following credentials:
+| Username | Password |
+| --- | --- |
+| Dummy | BadPassword123* |
+
+To use it you first have to load it into your database using the following commands:
+```
+python3 manage.py loaddata users polls
+```
