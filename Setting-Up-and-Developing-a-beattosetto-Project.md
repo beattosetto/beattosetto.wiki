@@ -1,5 +1,19 @@
 ## Preface
-In this page, we'll guide you through the setup and development process of a beattosetto project. In addition, we also provide various information that will be of use while developing.
+In this page, we'll guide you through the setup and development process of a **beattosetto** project. In addition, we also provide various information that will be of use in developing your project.
 
-## Requirements
-
+## Python Requirements
+We recommend Python version `3.9.x` for the best compatibility.
+| Module | Version |
+| --- | --- |
+| Django | 3.2.9 |
+| python-decouple | 3.5 |
+| gunicorn | 20.1.0 |
+| psycopg2-binary | 2.9.1 |
+| coverage | 6.1.1 |
+| pillow | 8.4.0 |
+| rurusetto-allauth | 0.45.0 |
+| django-crispy-forms | 1.13.0 |
+| random-username | 1.0.2 |
+| django-admin-interface | 0.17.3 |
+| django-social-share | 2.2.1 |
+| django-taggit | 1.5.1 |
