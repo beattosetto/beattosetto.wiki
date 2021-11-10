@@ -83,8 +83,13 @@ python manage.py runserver
 ```
 
 ## The osu! API
-**beattosetto** makes use of **osu! API V1**. If you want the website to be fully functional you'd need a key to said API.
+**beattosetto** makes use of **osu! API V1**. If you want the website to be fully functional you'd need a key to said API. <br/>
+Note that you need an osu! account to gain access to a key, **osu! account can only be create through the game itself**.
 
 To get a key for **osu! API V1** follow this link and follow the instructions: https://osu.ppy.sh/p/api <br/>
-For information about **osu! API V1** check out the official documentation: https://github.com/ppy/osu-api/wiki
+For information about **osu! API V1** check out the official documentation: https://github.com/ppy/osu-api/wiki <br/>
 
+In addition, **beattosetto** also uses **OAuth API** to connect **beattosetto** account with **osu!** account. To gain access you need to take following steps:
+1. Assuming that you've already created your osu! account, click on your profile picture then settings.
+2. Enter application name.
+3. Enter Callback URL, which is: `http://[Your domain name or loopback IP with port]/accounts/osu/login/callback/`
