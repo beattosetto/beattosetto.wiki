@@ -60,7 +60,7 @@ pip install -r requirements.txt
 And that's all for Python. Now for Django, we have a tiny setup to do and we're golden.
 
 ### Step 3: Running the Server
-Use this template environment file for your project:
+Use this template for your project's environment file:
 ```
 SECRET_KEY = 
 DEBUG = True
