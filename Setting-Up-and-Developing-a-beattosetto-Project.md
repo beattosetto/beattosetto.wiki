@@ -102,7 +102,7 @@ In addition, **beattosetto** also uses **OAuth API** to connect **beattosetto** 
 | Request an **OAuth API** key (logged in) | https://osu.ppy.sh/home/account/edit |
 
 ## rurusetto-allauth
-The `rurusetto-allauth` is a fork of `django-allauth` and was written by **HelloYeew**. The links to these modules' repositories can be found below:
+The `rurusetto-allauth` is a fork of `django-allauth` and was written by **HelloYeew**. This library is intended to extend the ability of `django-allauth` with the osu! OAuth. The links to these modules' repositories can be found below:
 | Module | Link |
 | --- | --- |
 | rurusetto-allauth | https://github.com/Rurusetto/rurusetto-django-allauth |
