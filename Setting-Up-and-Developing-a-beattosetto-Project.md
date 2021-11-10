@@ -81,3 +81,10 @@ Now try running the server! Run the command below:
 ```
 python manage.py runserver
 ```
+
+## The osu! API
+**beattosetto** makes use of **osu! API V1**. If you want the website to be fully functional you'd need a key to said API.
+
+To get a key for **osu! API V1** follow this link and follow the instructions: https://osu.ppy.sh/p/api <br/>
+For information about **osu! API V1** check out the official documentation: https://github.com/ppy/osu-api/wiki
+
