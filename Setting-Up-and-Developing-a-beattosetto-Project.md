@@ -116,5 +116,5 @@ We've provided you a dummy user with the following credentials:
 
 To use it you first have to load it into your database using the following commands:
 ```
-python3 manage.py loaddata users polls
+python manage.py loaddata users polls
 ```
