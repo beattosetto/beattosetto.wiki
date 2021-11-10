@@ -1,5 +1,5 @@
 ## Preface
-In this page, we'll guide you through the setup and development process of a **beattosetto** project. In addition, we also provide various information that will be of use in developing your project.
+In this page, we'll guide you through the setup and development process of a **beattosetto** project. In addition, we also provide various information that will be of use in developing your project. Finally, feel free to contact the developers if you have any questions!
 
 ## Python Requirements
 We recommend Python version `3.9.x` for the best compatibility.
@@ -17,3 +17,55 @@ We recommend Python version `3.9.x` for the best compatibility.
 | django-admin-interface | 0.17.3 |
 | django-social-share | 2.2.1 |
 | django-taggit | 1.5.1 |
+
+## Starting Development
+### Step 1: Cloning the Repository
+There are two ways to go about it, one being downloading as a zip file and the other being cloning via git command line. We will guide you through the latter method since the former is pretty straight forward (download and extract files).
+
+Navigate to your desired directory, then clone the **beattosetto** repository by entering the following command into your git command line:
+```
+git clone https://github.com/beattosetto/beattosetto.git
+```
+
+### Step 2: Setting Up the Environment
+First and foremost, we need to create a virtual environment for this project. We will use virtualenv in this case.
+
+Install virtualenv by running as a global package via this command:
+```
+pip install virtualenv
+```
+
+Then navigate to `...\beattosetto` and run the following command:
+```
+virtualenv [virtual environment name of choice]
+```
+
+Now that you have your virtual environment set up, you can now activate the virtual environment by running either one of the following commands:
+
+**Mac OS/Linux**
+```
+source [virtual environment name]/bin/activate
+```
+
+**Windows**
+```
+[virtual environment name]/Scripts/activate
+```
+
+After activating the virtual environment, to install all the required modules run the following command:
+```
+pip install -r requirements.txt
+```
+
+And that's all for Python. Now for Django, we have a tiny setup to do and we're golden.
+
+### Step 3: Running the Server
+Before running the server we have to migrate the database using the following command:
+```
+python manage.py migrate
+```
+
+Now try running the server! Run the command below:
+```
+python manage.py runserver
+```
