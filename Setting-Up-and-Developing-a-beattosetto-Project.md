@@ -93,3 +93,8 @@ In addition, **beattosetto** also uses **OAuth API** to connect **beattosetto** 
 1. Assuming that you've already created your osu! account, select your profile picture then settings. If you're already logged in, take the shortcut here: https://osu.ppy.sh/home/account/edit
 2. Enter application name.
 3. Enter Callback URL, which is: `http://[Your domain name or loopback IP with port]/accounts/osu/login/callback/`
+
+## rurusetto-allauth
+The `rurusetto-allauth` is a fork of `django-allauth` and was written by **HelloYeew**. The links to these modules' repositories can be found below:
+| rurusetto-allauth | https://github.com/Rurusetto/rurusetto-django-allauth |
+| django-allauth | https://github.com/pennersr/django-allauth |
