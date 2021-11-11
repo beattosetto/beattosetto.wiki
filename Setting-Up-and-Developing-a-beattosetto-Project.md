@@ -86,7 +86,7 @@ python manage.py runserver
 **beattosetto** makes use of **osu! API V1**. If you want the website to be fully functional you'd need a key to said API. <br/>
 Note that you need an osu! account to gain access to a key, **osu! account can only be create through the game itself**.
 
-To get a key for **osu! API V1** follow this link and follow the instructions: https://osu.ppy.sh/p/api <br/>
+To get a key for **osu! API V1** follow this link and its instructions: https://osu.ppy.sh/p/api <br/>
 For information about **osu! API V1** check out the official documentation: https://github.com/ppy/osu-api/wiki <br/>
 
 In addition, **beattosetto** also uses **OAuth API** to connect **beattosetto** account with **osu!** account. To gain access you need to take following steps:
