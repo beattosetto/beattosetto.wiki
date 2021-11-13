@@ -7,7 +7,6 @@
 - Add share with social network function
 - Usable back button
 - Find more bugs
-- Add search by beatmap name function
 - Refactor the code (using Pylint)
 - Convert old template to template tag
 - Add Listing page
@@ -27,7 +26,6 @@
 
 ## Acceptance Criteria
 - User can share their data (Profile, Collection) to social network.
-- User can search by using beatmap name.
 - Code have refactored.
 - Development have started.
 
