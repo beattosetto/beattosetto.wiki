@@ -11,18 +11,13 @@
 - Remove rating system (in model)
 - Join element with admin page
 - Add member page
-- Add member-only collection
 - Some possible refactor
 
 ## Features
 - Member page
-- Listing page
-  - have pagination
-- Collection page
-  - have pagination
-- Comment part
-  - can edit comment
-  - can delete comment
+- Listing page have pagination
+- Collection page have pagination
+- Comment in collection can edit comment and can delete comment.
 
 ## Acceptance Criteria
 - Website have better performance.
