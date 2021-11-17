@@ -31,9 +31,11 @@
 
 ## Retrospective
 What have we done?
-
+- We complete all features in this iteration.
+- Add some docstring.
+- Add rondom background.
 
 What needs improvement?
-
+- Nothing to improve because this iteration we use to find and fix bugs.
 
 [[Home]]
