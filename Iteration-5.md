@@ -33,9 +33,9 @@
 What have we done?
 - We complete all features in this iteration.
 - Add some docstring.
-- Add rondom background.
+- Add random background.
 
 What needs improvement?
-- Nothing to improve because this iteration we use to find and fix bugs.
+- Nothing to improve because we almost finish all tasks.
 
 [[Home]]
