@@ -30,6 +30,6 @@ What have we done?
 - Add editing and deleting commmment
 
 What needs improvement?
-- 
+- We already complete the project 2-3 weeks ago so nothing to improve, just improve the performance.
 
 [[Home]]
