@@ -25,9 +25,11 @@
 
 ## Retrospective
 What have we done?
-
+- Add pagination in listing and collection page.
+- Add member page
+- Add editing and deleting commmment
 
 What needs improvement?
-
+- 
 
 [[Home]]
