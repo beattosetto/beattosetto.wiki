@@ -1,6 +1,8 @@
 ## Preface
 In this page, we'll guide you through the setup process of a **beattosetto** project. In addition, we also provide various information that will be of use in developing your project. Finally, feel free to contact the developers if you have any questions!
 
+**Note:** For Windows users, replace `/` in paths with `/`. 
+
 ## Python Requirements
 We recommend Python version `3.9.x` for the best compatibility. Below are all of the modules used by **beattosetto**.
 | Module | Version |
@@ -35,7 +37,7 @@ Install virtualenv by running as a global package via this command:
 pip install virtualenv
 ```
 
-Then navigate to `...\beattosetto` and run the following command:
+Then navigate to `.../beattosetto` and run the following command:
 ```
 virtualenv [virtual environment name]
 ```
