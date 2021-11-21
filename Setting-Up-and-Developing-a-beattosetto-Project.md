@@ -70,7 +70,7 @@ OSU_OAUTH_CLIENT_ID =
 OSU_OAUTH_CLIENT_SECRET = 
 OSU_API_V1_KEY = 
 ``` 
-Place the `.env` in `...\beattosetto\beattosetto`
+Place the `.env` in `...\beattosetto\beattosetto` (The directory that contains `manage.py`)
 
 Before running the server we have to migrate the database using the following command:
 ```
