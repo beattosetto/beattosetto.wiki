@@ -4,21 +4,7 @@ In this page, we'll guide you through the setup process of a **beattosetto** pro
 **Note:** For Windows users, replace `/` in paths with `\`. 
 
 ## Python Requirements
-We recommend Python version `3.9.x` for the best compatibility. Below are all of the modules used by **beattosetto**.
-| Module | Version |
-| --- | --- |
-| Django | 3.2.9 |
-| python-decouple | 3.5 |
-| gunicorn | 20.1.0 |
-| psycopg2-binary | 2.9.1 |
-| coverage | 6.1.1 |
-| pillow | 8.4.0 |
-| rurusetto-allauth | 0.45.0 |
-| django-crispy-forms | 1.13.0 |
-| random-username | 1.0.2 |
-| django-admin-interface | 0.17.3 |
-| django-social-share | 2.2.1 |
-| django-taggit | 1.5.1 |
+We recommend Python version `3.9.x` for the best compatibility.
 
 ## Starting Development
 ### Step 1: Cloning the Repository
