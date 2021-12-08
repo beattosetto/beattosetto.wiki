@@ -13,3 +13,5 @@
 - [[Iteration 4]] and [Iteration 4 Taskboards](https://github.com/beattosetto/beattosetto/projects/4)
 - [[Iteration 5]] and [Iteration 5 Taskboards](https://github.com/beattosetto/beattosetto/projects/5)
 - [[Iteration 6]] and [Iteration 6 Taskboards](https://github.com/beattosetto/beattosetto/projects/6)
+## Presentation Slide
+https://docs.google.com/presentation/d/1sGLShg-zsWR5gTWm3X8LeURVZRBqIAxa-GmZ4EA2K6c/edit?usp=sharing
